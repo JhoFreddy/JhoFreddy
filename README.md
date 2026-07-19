@@ -1,3 +1,4 @@
+![Portada](https://github.com/JhoFreddy/JhoFreddy/blob/main/_.jpeg?raw=true)
 # Hey, I'm Jhona!
 
 
